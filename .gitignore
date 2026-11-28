@@ -1,0 +1,12 @@
+# Capturas e arquivos de diagnóstico locais
+error_capture.txt
+output_capture.txt
+stderr.txt
+real_crash.txt
+run_diag.ps1
+diag_minimal.ps1
+
+# Materiais pessoais e artefatos compilados
+GUIA_OTIMIZACAO_MESTRE.md
+WinOptimizer.exe
+*.log
